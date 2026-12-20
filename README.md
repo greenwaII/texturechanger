@@ -2,7 +2,7 @@
 
 [Download the latest Windows executable](https://github.com/greenwaII/texturechanger/raw/refs/heads/main/texturechanger.exe)
 
-## Version 1.7.0
+## Version 1.7.1
 
 - Solid Colors flattens recognized BedWars textures to their original RGB colors. Gray Colors deliberately uses grayscale.
 - A local cache catalog recognizes 169 block texture fingerprints. Shop textures can be recognized by the bundled reference or marked manually in the cache browser.
@@ -10,7 +10,7 @@
 - Texture changes use the existing backup and restore workflow. No executor, connector, MCP server, or live client integration is required.
 - FastFlags JSON editing, file and clipboard import, export, validation, and backups.
 - FastFlags now detect the running or newest installed Windows player and write ClientAppSettings.json beside RobloxPlayerBeta.exe. A saved preset is retained for updates.
-- A maximum FPS selector uses Roblox's own settings file and waits for the player to close before saving. Roblox's supported Windows caps go up to 240 FPS.
+- The maximum FPS field accepts custom values, including 500, and an Unlimited preset (9999). It waits for the player to close, saves the request to Roblox's settings file, and checks the saved value. Roblox may reset values above its supported 240 FPS limit.
 - Gray Sky flattens the six bundled sky textures and any manually marked custom sky faces, with original texture backups.
 - The existing sound search, preview, replacement, and restore tools and cached-material browser remain available.
 
