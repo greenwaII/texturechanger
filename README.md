@@ -2,16 +2,19 @@
 
 [Download the latest Windows executable](https://github.com/greenwaII/texturechanger/raw/refs/heads/main/texturechanger.exe)
 
-## Version 1.5.0
+## Version 1.6.0
 
-- Solid and gray colors for BedWars blocks, with optional shopkeeper texture removal.
-- Selective live texture removal preserves effect paths, armor trims, Whisper trims, player characters, particles, and trails.
-- Preview, restore, and automatic handling of new blocks in the selected Roblox session.
+- Solid Colors flattens recognized BedWars textures to their original RGB colors. Gray Colors deliberately uses grayscale.
+- A local cache catalog recognizes 169 block texture fingerprints. Shop textures can be recognized by the bundled reference or marked manually in the cache browser.
+- Unknown cached textures are excluded by default, including effects and trims. You can label additional block or shop textures or mark any texture Protected.
+- Texture changes use the existing backup and restore workflow. No executor, connector, MCP server, or live client integration is required.
 - FastFlags JSON editing, file and clipboard import, export, validation, and backups.
 - The existing sound search, preview, replacement, and restore tools and cached-material browser remain available.
 
-For the live texture modes, join BedWars with your existing Roblox executor MCP connector. Refresh the connected-client selector, choose a client, and select the categories you want. Click Solid Colors or Gray Colors. Use Restore to undo the local changes. Refresh and reapply after joining another server.
+Join BedWars and let the map and shops load once. Scan the local Roblox cache, select the texture categories you want, and click Solid Colors or Gray Colors. Rejoin Roblox to see the cached changes.
 
-The default Roblox material options are available in the Info tab. Cached sounds and FastFlags do not require the MCP connection.
+Use View cached textures to preview unrecognized textures and mark additional blocks or shopkeepers. Protected and unrecognized textures are excluded from automatic changes. Use Restore textures to recover backed-up originals. Cache entries that Roblox replaces or clears may need a fresh scan and apply.
+
+The default Roblox material options are available in the Info tab. Sounds and FastFlags remain standalone.
 
 Restart Roblox after saving FastFlags. The live client applies Roblox's [official FastFlag allowlist](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569).
