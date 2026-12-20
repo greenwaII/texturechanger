@@ -2,7 +2,7 @@
 
 [Download the latest Windows executable](https://github.com/greenwaII/texturechanger/raw/refs/heads/main/texturechanger.exe)
 
-## Version 1.7.1
+## Version 1.7.2
 
 - Solid Colors flattens recognized BedWars textures to their original RGB colors. Gray Colors deliberately uses grayscale.
 - A local cache catalog recognizes 169 block texture fingerprints. Shop textures can be recognized by the bundled reference or marked manually in the cache browser.
@@ -18,6 +18,6 @@ Join BedWars and let the map and shops load once. Scan the local Roblox cache, s
 
 Use View cached textures to preview unrecognized textures and mark additional blocks, shopkeepers or custom sky faces. Protected and unrecognized textures are excluded from automatic changes. Use Restore textures to recover backed-up originals. Cache entries that Roblox replaces or clears may need a fresh scan and apply.
 
-The default Roblox material options are available in the Info tab. Sounds and FastFlags remain standalone.
+The app has three tabs: Textures, Sounds, and FastFlags. Default Roblox material options are on the Textures tab.
 
 Restart Roblox after saving FastFlags or applying the sky mode. The live client applies Roblox's [official FastFlag allowlist](https://devforum.roblox.com/t/allowlist-for-local-client-configuration-via-fast-flags/3966569). A custom 500 FPS value is outside Roblox's supported options and may be reset by the client.
