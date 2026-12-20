@@ -2,7 +2,7 @@
 
 [Download the latest Windows executable](https://github.com/greenwaII/texturechanger/raw/refs/heads/main/texturechanger.exe)
 
-## Version 1.7.3
+## Version 1.7.4
 
 - Solid Colors flattens recognized BedWars textures to their original RGB colors. Gray Colors deliberately uses grayscale.
 - A local cache catalog recognizes 169 block texture fingerprints. Shop textures can be recognized by the bundled reference or marked manually in the cache browser.
